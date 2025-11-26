@@ -1,0 +1,130 @@
+.container {
+    min-height: 100vh;
+    background-color: #1a1a2e;
+    color: #fff;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    border-bottom: 1px solid #0f3460;
+}
+
+.title {
+    color: #e94560;
+    font-size: 24px;
+    margin: 0;
+}
+
+.userInfo {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.logoutBtn {
+    padding: 8px 16px;
+    border-radius: 6px;
+    border: 1px solid #e94560;
+    background-color: transparent;
+    color: #e94560;
+    cursor: pointer;
+}
+
+.logoutBtn:hover {
+    background-color: #e94560;
+    color: #fff;
+}
+
+.main {
+    padding: 40px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.createBtn {
+    padding: 14px 28px;
+    border-radius: 6px;
+    border: none;
+    background-color: #e94560;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+
+.createBtn:disabled {
+    opacity: 0.6;
+}
+
+.roundsList {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.roundCard {
+    background-color: #16213e;
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid #0f3460;
+}
+
+.roundLink {
+    color: #4fc3f7;
+    font-size: 14px;
+    text-decoration: none;
+    font-family: monospace;
+}
+
+.roundLink:hover {
+    text-decoration: underline;
+}
+
+.roundInfo {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #ccc;
+    line-height: 1.6;
+}
+
+.divider {
+    border: none;
+    border-top: 1px solid #0f3460;
+    margin: 16px 0;
+}
+
+.status {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.statusCooldown {
+    color: #ffd93d;
+}
+
+.statusActive {
+    color: #6bcb77;
+}
+
+.statusFinished {
+    color: #95a5a6;
+}
+
+.loading {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #1a1a2e;
+    color: #fff;
+}
+
+.empty {
+    text-align: center;
+    color: #888;
+    font-size: 18px;
+}

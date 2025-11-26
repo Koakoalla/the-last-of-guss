@@ -1,0 +1,83 @@
+.container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #1a1a2e;
+}
+
+.card {
+    background-color: #16213e;
+    border-radius: 12px;
+    padding: 40px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.title {
+    color: #e94560;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 24px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.label {
+    color: #fff;
+    font-size: 14px;
+}
+
+.input {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #0f3460;
+    background-color: #1a1a2e;
+    color: #fff;
+    font-size: 16px;
+    outline: none;
+}
+
+.input:focus {
+    border-color: #e94560;
+}
+
+.button {
+    padding: 14px;
+    border-radius: 6px;
+    border: none;
+    background-color: #e94560;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.button:hover {
+    opacity: 0.9;
+}
+
+.button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.error {
+    color: #ff6b6b;
+    font-size: 14px;
+    text-align: center;
+    padding: 10px;
+    background-color: rgba(255, 107, 107, 0.1);
+    border-radius: 6px;
+}

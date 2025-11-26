@@ -1,0 +1,17 @@
+import { Navigate } from 'react-router-dom';
+import { useAuth } from '../hooks/useAuth';
+import type { ReactNode } from 'react';
+import styles from './ProtectedRoute.module.css';
+
+interface ProtectedRouteProps {
+    children: ReactNode;
+}
+
+export function ProtectedRoute({ children }: ProtectedRouteProps) {
+    const { user, loading } = useAuth();
+
+    if (loading) return <div className={styles.loading}>Загрузка...</div>;
+    if (!user) return <Navigate to="/login" replace />;
+
+    return children;
+}

@@ -1,0 +1,13 @@
+.goose {
+    cursor: pointer;
+    transition: transform 0.1s;
+    user-select: none;
+    opacity: 1;
+    font-size: 120px;
+    line-height: 1;
+}
+
+.disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
